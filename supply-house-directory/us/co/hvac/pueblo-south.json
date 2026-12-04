@@ -37,6 +37,7 @@
         "Mitsubishi",
         "Bard",
         "Drake",
+        "Refco",
         "Sporlan",
         "Sanuvox",
         "Emerson/Copeland"
@@ -44,7 +45,8 @@
       "services": [],
       "sources": [
         "https://www.galarson.com/locations",
-        "https://www.google.com/maps/place/Gustave+A+Larson+Pueblo"
+        "https://www.google.com/maps/place/Gustave+A+Larson+Pueblo",
+        "https://www.gohvacr.com/brands"
       ],
       "trades": [
         "HVAC"

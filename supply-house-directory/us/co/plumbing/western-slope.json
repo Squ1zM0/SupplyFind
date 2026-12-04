@@ -603,6 +603,7 @@
         "KOHLER",
         "Moen",
         "PROFLO",
+        "Refco",
         "Rinnai",
         "Signature Hardware",
         "State",
@@ -627,7 +628,8 @@
       ],
       "sources": [
         "https://www.ferguson.com/store/co/glenwood+springs/plumbingpvf-2705",
-        "https://www.google.com/maps/place/Ferguson+Plumbing+Glenwood+Springs"
+        "https://www.google.com/maps/place/Ferguson+Plumbing+Glenwood+Springs",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "trades": [
         "Plumbing"

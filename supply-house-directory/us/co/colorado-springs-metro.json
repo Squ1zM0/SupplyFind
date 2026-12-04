@@ -25,14 +25,16 @@
         "Aprilaire",
         "LG",
         "Bosch",
-        "Nu-Calgon"
+        "Nu-Calgon",
+        "Refco"
       ],
       "partsFor": [
         "HVAC"
       ],
       "notes": "Exclusive Rheem distributor for Colorado/Wyoming, also carrying Honeywell, Aprilaire, LG, and Bosch. Source: Comfort Air Distributing Denver, verified 2025-12-26 [Arrival coordinates refined 2025-12-27: Generic entrance precision] [2026-10-24: branch moved to 1440 Paonia St per official comfortairdistributing.com locations page; address/phone/hours/coords updated.]",
       "sources": [
-        "https://www.comfortairdistributing.com/"
+        "https://www.comfortairdistributing.com/",
+        "https://www.comfortairdistributing.com/item/refco-3004146"
       ],
       "trades": [
         "HVAC"
@@ -180,14 +182,16 @@
         "Rheem",
         "Mitsubishi",
         "Honeywell",
-        "Fujitsu"
+        "Fujitsu",
+        "Refco"
       ],
       "partsFor": [
         "HVAC"
       ],
       "notes": "Major HVAC distributor with 1,700+ manufactured/remanufactured parts. Source: sidharvey.com/OurBrands, verified 2025-12-26 [Arrival coordinates refined 2025-12-27: Generic entrance precision] [2026-10-24: branch moved to 741 Clark Pl Unit 140 per sidharvey.com locator; address/phone/hours/coords updated, hours via linked Maps page.]",
       "sources": [
-        "https://www.sidharvey.com/wps/portal/c/OurBrands"
+        "https://www.sidharvey.com/wps/portal/c/OurBrands",
+        "https://www.sidharvey.com/wps/portal/c/Manufacturers"
       ],
       "trades": [
         "HVAC"
@@ -698,6 +702,7 @@
         "Peerless",
         "PROSELECT",
         "PROSELECT FORCE",
+        "Refco",
         "Rheem",
         "RunTru",
         "Ruud",
@@ -712,7 +717,8 @@
       "notes": "Multi-trade distributor carrying HVAC (American Standard, Fujitsu, Mitsubishi, Honeywell), plumbing (Kohler, Moen, Delta), and waterworks products. Source: Ferguson official line cards, verified 2025-12-26 [Arrival coordinates refined 2025-12-27: Industrial/warehouse location]",
       "sources": [
         "https://www.ferguson.com/store/co/colorado-springs",
-        "https://www.google.com/maps/place/Ferguson+Plumbing+Supply+Colorado+Springs"
+        "https://www.google.com/maps/place/Ferguson+Plumbing+Supply+Colorado+Springs",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "trades": [
         "HVAC",
@@ -1770,6 +1776,7 @@
         "Emerson Flow Controls",
         "Kason",
         "Parker",
+        "Refco",
         "Supco",
         "Unico"
       ],
@@ -1783,7 +1790,8 @@
       ],
       "website": "https://www.uri.com/",
       "sources": [
-        "https://www.uri.com/locations/"
+        "https://www.uri.com/locations/",
+        "https://www.uri.com/brand-index-cms-page.brandindex"
       ],
       "notes": "Major independent HVAC/R distributor carrying Copeland, Daikin, Bosch, Honeywell, Emerson, and other leading brands. Source: URI official line card, verified 2025-12-26",
       "trades": [
@@ -1831,7 +1839,8 @@
       "lon": -104.72562,
       "brandsRep": [
         "Hercules",
-        "Hercules MightyTough"
+        "Hercules MightyTough",
+        "Refco"
       ],
       "partsFor": [
         "HVAC sheet metal",
@@ -1862,7 +1871,8 @@
       "postalCode": "80916",
       "coordsStatus": "verified",
       "sources": [
-        "https://www.herculesindustries.com/locations/"
+        "https://www.herculesindustries.com/locations/",
+        "https://www.herculesindustries.com/brands"
       ],
       "geoPrecision": "entrance",
       "geoVerifiedDate": "2025-12-26",
@@ -4802,7 +4812,8 @@
         "Carrier",
         "Goodman",
         "Rheem",
-        "Mitsubishi Electric"
+        "Mitsubishi Electric",
+        "Refco"
       ],
       "brandListType": "workbook line card (company-wide Ferguson HVAC brands, regional variation stated; see workbook All Locations row 72)",
       "brandSourceUrl": "https://www.fergusonhvac.com/product-info/",
@@ -4810,7 +4821,8 @@
       "lon": -104.82552,
       "coordsStatus": "verified",
       "sources": [
-        "https://www.ferguson.com/store/co/colorado+springs/hvac-0270"
+        "https://www.ferguson.com/store/co/colorado+springs/hvac-0270",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "notes": "HVAC branch, Suite B, phone 719-216-0924 \u2014 DISTINCT from Ferguson Plumbing at the same complex (Ste A, 719-260-9446, repo records co-cos-ferguson-002 and ferguson-plumbing-cos-northpark). Suite + phone + trade all differ; do NOT merge into the plumbing record. Email is Ferguson company-wide customer support as published (workbook note), not a branch-direct address.",
       "geoPrecision": "address",

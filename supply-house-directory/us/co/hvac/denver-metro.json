@@ -30,6 +30,7 @@
         "HVAC"
       ],
       "brandsRep": [
+        "Refco",
         "Trane",
         "Rheem",
         "Ruud"
@@ -37,7 +38,8 @@
       "services": [],
       "sources": [
         "https://www.galarson.com/locations",
-        "https://www.google.com/maps/place/Gustave+A+Larson+Englewood"
+        "https://www.google.com/maps/place/Gustave+A+Larson+Englewood",
+        "https://www.gohvacr.com/brands"
       ],
       "trades": [
         "HVAC"
@@ -300,13 +302,15 @@
         "Honeywell/Resideo",
         "International Comfort Products",
         "Mueller",
+        "Refco",
         "Rheem",
         "Weil-McLain"
       ],
       "services": [],
       "sources": [
         "https://www.google.com/maps/place/Sid+Harvey+Centennial",
-        "https://www.sidharvey.com/wps/portal/c/Locations"
+        "https://www.sidharvey.com/wps/portal/c/Locations",
+        "https://www.sidharvey.com/wps/portal/c/Manufacturers"
       ],
       "trades": [
         "HVAC"
@@ -375,13 +379,15 @@
         "Honeywell/Resideo",
         "International Comfort Products",
         "Mueller",
+        "Refco",
         "Rheem",
         "Weil-McLain"
       ],
       "services": [],
       "sources": [
         "https://www.google.com/maps/place/Sid+Harvey+Denver",
-        "https://www.mapquest.com/us/colorado/sid-harveys-9964334"
+        "https://www.mapquest.com/us/colorado/sid-harveys-9964334",
+        "https://www.sidharvey.com/wps/portal/c/Manufacturers"
       ],
       "trades": [
         "HVAC"
@@ -442,13 +448,15 @@
       ],
       "brandsRep": [
         "Ameristar",
+        "Refco",
         "ServiceFirst",
         "Trane"
       ],
       "services": [],
       "sources": [
         "https://www.tranesupply.com/store-locator",
-        "https://www.google.com/maps/place/Trane+Supply+Englewood"
+        "https://www.google.com/maps/place/Trane+Supply+Englewood",
+        "https://www.tranesupply.com/product/combi/01t4w00000P2CNOAA3"
       ],
       "trades": [
         "HVAC"

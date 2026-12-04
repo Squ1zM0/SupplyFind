@@ -28,7 +28,8 @@
         "Manitowoc Ice",
         "Indigo NXT",
         "Koolaire",
-        "Multiplex"
+        "Multiplex",
+        "Refco"
       ],
       "partsFor": [
         "HVAC"
@@ -53,7 +54,8 @@
       },
       "coordsStatus": "verified",
       "sources": [
-        "https://www.bakerdist.com/locations"
+        "https://www.bakerdist.com/locations",
+        "https://www.bakerdist.com/brands/"
       ],
       "geoPrecision": "storefront",
       "geoVerifiedDate": "2026-10-30",
@@ -83,6 +85,7 @@
         "Mitsubishi",
         "Bard",
         "Drake",
+        "Refco",
         "Sporlan",
         "Sanuvox",
         "Emerson/Copeland"
@@ -96,7 +99,8 @@
       ],
       "sources": [
         "https://www.galarson.com/locations",
-        "https://www.google.com/maps/place/Gustave+A+Larson+Denver"
+        "https://www.google.com/maps/place/Gustave+A+Larson+Denver",
+        "https://www.gohvacr.com/brands"
       ],
       "notes": "HVAC distributor. Regional HVAC distributor, verified 2025-12-26 [Arrival coordinates refined 2025-12-27: Multi-tenant complex]",
       "trades": [
@@ -296,14 +300,16 @@
         "Aprilaire",
         "LG",
         "Bosch",
-        "Nu-Calgon"
+        "Nu-Calgon",
+        "Refco"
       ],
       "partsFor": [
         "HVAC"
       ],
       "notes": "Comfort Air Distributing Rheem Wholesaler. Exclusive Rheem distributor for Colorado/Wyoming, also carrying Honeywell, Aprilaire, LG, and Bosch. Address updated per user feedback, verified 2025-12-27 [Arrival coordinates refined 2025-12-27: Generic entrance precision]",
       "sources": [
-        "https://www.comfortairdistributing.com/"
+        "https://www.comfortairdistributing.com/",
+        "https://www.comfortairdistributing.com/item/refco-3004146"
       ],
       "trades": [
         "HVAC"
@@ -1595,7 +1601,8 @@
         "Aprilaire",
         "LG",
         "Bosch",
-        "Nu-Calgon"
+        "Nu-Calgon",
+        "Refco"
       ],
       "partsFor": [
         "HVAC"
@@ -1603,7 +1610,8 @@
       "notes": "Exclusive Rheem distributor for Colorado/Wyoming, also carrying Honeywell, Aprilaire, LG, and Bosch. Source: User report via Google Maps link, verified 2026-01-10",
       "sources": [
         "https://www.comfortairdistributing.com/",
-        "https://maps.app.goo.gl/QRGXHHsWswqSh5E99"
+        "https://maps.app.goo.gl/QRGXHHsWswqSh5E99",
+        "https://www.comfortairdistributing.com/item/refco-3004146"
       ],
       "trades": [
         "HVAC"
@@ -1729,6 +1737,7 @@
         "KOHLER",
         "Moen",
         "PROFLO",
+        "Refco",
         "Rinnai",
         "Signature Hardware",
         "State",
@@ -1746,7 +1755,8 @@
       "notes": "Co-located plumbing/PVF and HVAC departments at same physical location. Source: Ferguson official website, verified 2025-12-26. Multi-trade distributor carrying HVAC (American Standard, Fujitsu, Mitsubishi, Honeywell), plumbing (Kohler, Moen, Delta), and waterworks products. Source: Ferguson official line cards, verified 2025-12-26 [Arrival coordinates refined 2025-12-27: Generic entrance precision]",
       "sources": [
         "https://www.fergusonhvac.com/wp-content/uploads/2023/01/1866470_HVAC_Line-Cards_NATL_American-Standard-Line-Card-1.pdf",
-        "https://www.fergusonhome.com/brands/c109293"
+        "https://www.fergusonhome.com/brands/c109293",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "trades": [
         "HVAC",
@@ -1987,7 +1997,8 @@
       "lon": -105.0039,
       "brandsRep": [
         "Hercules",
-        "Hercules MightyTough"
+        "Hercules MightyTough",
+        "Refco"
       ],
       "partsFor": [
         "Sheet Metal",
@@ -2002,7 +2013,8 @@
       "notes": "Corporate HQ with physical retail/distribution storefront. Walk-in business hours M-F 6:30am-4:30pm, Sat 8am-12pm. Source: https://www. herculesindustries. com/locations/, verified 2025-12-26. Ductwork manufacturer and HVAC supply house. Source: herculesindustries. [Coordinate refinement 2025-12-27: Moved from street position to warehouse entrance. Industrial facility with customer counter.] [Arrival coordinates refined 2025-12-27: Warehouse location]",
       "id": "co-herculesindu-d7ea9ca0",
       "sources": [
-        "https://www.herculesindustries.com/locations/"
+        "https://www.herculesindustries.com/locations/",
+        "https://www.herculesindustries.com/brands"
       ],
       "trades": [
         "HVAC"
@@ -3492,6 +3504,7 @@
       "lon": -105.0182,
       "brandsRep": [
         "Ameristar",
+        "Refco",
         "ServiceFirst",
         "Trane"
       ],
@@ -3520,7 +3533,8 @@
       },
       "coordsStatus": "verified",
       "sources": [
-        "https://www.tranesupply.com/locations"
+        "https://www.tranesupply.com/locations",
+        "https://www.tranesupply.com/product/combi/01t4w00000P2CNOAA3"
       ],
       "geoPrecision": "entrance",
       "geoVerifiedDate": "2025-12-27",
@@ -3578,6 +3592,7 @@
         "Emerson Flow Controls",
         "Kason",
         "Parker",
+        "Refco",
         "Supco",
         "Unico"
       ],
@@ -3590,7 +3605,8 @@
       ],
       "sources": [
         "https://www.uri.com",
-        "https://www.google.com/maps/place/United+Refrigeration+Denver"
+        "https://www.google.com/maps/place/United+Refrigeration+Denver",
+        "https://www.uri.com/brand-index-cms-page.brandindex"
       ],
       "notes": "Major independent HVAC/R distributor carrying Copeland, Daikin, Bosch, Honeywell, Emerson, and other leading brands. Source: URI official line card, verified 2025-12-26 [Arrival coordinates refined 2025-12-27: Multi-tenant complex]",
       "trades": [
@@ -3771,7 +3787,9 @@
       "email": null,
       "hours": "Mon-Fri 8:00 AM-5:00 PM",
       "branchLocatorUrl": "http://www.bakerdist.com",
-      "brandsRep": [],
+      "brandsRep": [
+        "Refco"
+      ],
       "brandListType": "no published line card",
       "brandsNote": "Line card not publicly published - call branch to confirm",
       "brandSourceUrl": "https://www.bakerdist.com/baker-history",
@@ -3798,7 +3816,8 @@
       "notes": "ZIP not shown - left blank | V2 2026-10-24: No published line card found. Company states it carries 500+ manufacturers (per trade release) and its own Grandaire private-label HVAC equipment line (per official history); no enumerable brand list is published. Call branch to confirm. [Added to SupplyFind 2026-10-24 from Colorado spreadsheet v4; coordinates pending verification.]",
       "sources": [
         "http://www.bakerdist.com",
-        "http://www.bakerdist.com/"
+        "http://www.bakerdist.com/",
+        "https://www.bakerdist.com/brands/"
       ],
       "lat": 39.69633,
       "lon": -104.99604,
@@ -4975,6 +4994,7 @@
         "KOHLER",
         "Moen",
         "PROFLO",
+        "Refco",
         "Rinnai",
         "Signature Hardware",
         "State",
@@ -5006,7 +5026,8 @@
       "notes": "Co-located with Ferguson Home showroom 303-749-2240 | V2 2026-10-24: Company-wide. NO published Ferguson Plumbing line card found; this is the featured-brand set from Ferguson.com category pages (v1 set plus American Standard, TOTO and A.O. Smith evidenced on Ferguson.com), NOT an exhaustive line card. Ferguson catalog runs to thousands of brands; do not present as full. [Added to SupplyFind 2026-10-24 from Colorado spreadsheet v4; coordinates pending verification.]",
       "sources": [
         "https://www.ferguson.com/store/co/thornton/plumbingpvf-1739",
-        "https://www.ferguson.com/store/co/thornton/plumbingpvf-1739"
+        "https://www.ferguson.com/store/co/thornton/plumbingpvf-1739",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "lat": 39.96585,
       "lon": -104.98194,
@@ -6541,7 +6562,8 @@
       "branchLocatorUrl": "https://www.herculesindustries.com",
       "brandsRep": [
         "Hercules",
-        "Hercules MightyTough"
+        "Hercules MightyTough",
+        "Refco"
       ],
       "brandListType": "published line card (spreadsheet v4)",
       "brandsNote": "",
@@ -6569,7 +6591,8 @@
       "notes": "ZIP not shown - left blank | V2 2026-10-24: No published third-party brand line card found. Hercules is primarily a manufacturer/distributor of its own HVAC sheet metal/duct and its own Hercules MightyTough sealants and adhesives (per official About page); distributed equipment brands are not published as a line card. Call branch to confirm equipment lines. [Added to SupplyFind 2026-10-24 from Colorado spreadsheet v4; coordinates pending verification.]",
       "sources": [
         "https://www.herculesindustries.com",
-        "https://www.herculesindustries.com/"
+        "https://www.herculesindustries.com/",
+        "https://www.herculesindustries.com/brands"
       ],
       "lat": 39.78199,
       "lon": -104.87194,
@@ -6589,7 +6612,8 @@
       "branchLocatorUrl": "https://www.herculesindustries.com",
       "brandsRep": [
         "Hercules",
-        "Hercules MightyTough"
+        "Hercules MightyTough",
+        "Refco"
       ],
       "brandListType": "published line card (spreadsheet v4)",
       "brandsNote": "",
@@ -6617,7 +6641,8 @@
       "notes": "ZIP not shown - left blank | V2 2026-10-24: No published third-party brand line card found. Hercules is primarily a manufacturer/distributor of its own HVAC sheet metal/duct and its own Hercules MightyTough sealants and adhesives (per official About page); distributed equipment brands are not published as a line card. Call branch to confirm equipment lines. [Added to SupplyFind 2026-10-24 from Colorado spreadsheet v4; coordinates pending verification.]",
       "sources": [
         "https://www.herculesindustries.com",
-        "https://www.herculesindustries.com/"
+        "https://www.herculesindustries.com/",
+        "https://www.herculesindustries.com/brands"
       ],
       "lat": 39.79013,
       "lon": -104.98027,
@@ -8117,7 +8142,9 @@
       "email": null,
       "hours": "Mon-Fri 7:00 AM-4:00 PM",
       "branchLocatorUrl": "https://www.reece.com/hvac",
-      "brandsRep": [],
+      "brandsRep": [
+        "Refco"
+      ],
       "brandListType": "no published line card",
       "brandsNote": "Line card not publicly published - call branch to confirm",
       "brandSourceUrl": "Line card not publicly published - call branch to confirm",
@@ -8144,7 +8171,8 @@
       "notes": "ZIP not shown - left blank; formerly Morrison Supply lineage - verify branding at branch | V2 2026-10-24: No published line card found for the Denver Reece HVAC branch (checked Reece/MORSCO sources; US Reece operates via MORSCO brands, but no Denver branch brand list is published). [Added to SupplyFind 2026-10-24 from Colorado spreadsheet v4; coordinates pending verification.]",
       "sources": [
         "https://www.reece.com/hvac",
-        "https://www.reece.com/hvac"
+        "https://www.reece.com/hvac",
+        "https://www.reece.com/search/product/refco/gobi-ii-100-to-240v-11-gph-65-6-ft-condensate-removal-pump/3004145/2124906"
       ],
       "lat": 39.78281,
       "lon": -104.93007,

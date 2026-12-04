@@ -369,6 +369,7 @@
         "KOHLER",
         "Moen",
         "PROFLO",
+        "Refco",
         "Rinnai",
         "Signature Hardware",
         "State",
@@ -393,7 +394,8 @@
       ],
       "sources": [
         "https://www.ferguson.com/store/co/colorado-springs",
-        "https://www.google.com/maps/place/Ferguson+Plumbing+Supply+Colorado+Springs"
+        "https://www.google.com/maps/place/Ferguson+Plumbing+Supply+Colorado+Springs",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "trades": [
         "HVAC",

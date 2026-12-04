@@ -37,6 +37,7 @@
         "Mitsubishi",
         "Bard",
         "Drake",
+        "Refco",
         "Sporlan",
         "Sanuvox",
         "Emerson/Copeland"
@@ -44,7 +45,8 @@
       "services": [],
       "sources": [
         "https://www.galarson.com/locations",
-        "https://www.google.com/maps/place/Gustave+A+Larson+Colorado+Springs"
+        "https://www.google.com/maps/place/Gustave+A+Larson+Colorado+Springs",
+        "https://www.gohvacr.com/brands"
       ],
       "trades": [
         "HVAC"
@@ -233,13 +235,15 @@
       ],
       "brandsRep": [
         "Ameristar",
+        "Refco",
         "ServiceFirst",
         "Trane"
       ],
       "services": [],
       "sources": [
         "https://www.tranesupply.com/store-locator",
-        "https://www.google.com/maps/place/Trane+Supply+Colorado+Springs"
+        "https://www.google.com/maps/place/Trane+Supply+Colorado+Springs",
+        "https://www.tranesupply.com/product/combi/01t4w00000P2CNOAA3"
       ],
       "trades": [
         "HVAC"

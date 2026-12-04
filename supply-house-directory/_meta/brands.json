@@ -95071,9 +95071,79 @@
    ],
    "supplyHouses": [
     {
+     "company": "Comfort Air Distributing",
+     "branch": "Comfort Air Distributing \u2013 Broomfield",
+     "city": "Broomfield"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing Supply \u2013 Longmont",
+     "city": "Longmont"
+    },
+    {
+     "company": "United Refrigeration",
+     "branch": "United Refrigeration (URI) \u2013 Louisville",
+     "city": "Louisville"
+    },
+    {
+     "company": "Ferguson Plumbing Supply",
+     "branch": "Ferguson Plumbing Supply - Steamboat Springs",
+     "city": "Steamboat Springs"
+    },
+    {
+     "company": "Ferguson Plumbing Supply",
+     "branch": "Ferguson Plumbing Supply - Avon",
+     "city": "Avon"
+    },
+    {
+     "company": "Comfort Air Distributing",
+     "branch": "Comfort Air Distributing \u2013 Colorado Springs",
+     "city": "Colorado Springs"
+    },
+    {
+     "company": "Sid Harvey",
+     "branch": "Sid Harvey \u2013 Colorado Springs",
+     "city": "Colorado Springs"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing Supply (Colorado Springs - Northpark)",
+     "city": "Colorado Springs"
+    },
+    {
+     "company": "United Refrigeration",
+     "branch": "United Refrigeration Inc (Branch 408)",
+     "city": "Colorado Springs"
+    },
+    {
+     "company": "Hercules Industries",
+     "branch": "Hercules Industries \u2013 Colorado Springs",
+     "city": "Colorado Springs"
+    },
+    {
      "company": "Geary Pacific Supply",
      "branch": "Geary Pacific Supply - Colorado Springs",
      "city": "Colorado Springs"
+    },
+    {
+     "company": "Ferguson HVAC",
+     "branch": "Ferguson HVAC \u2013 Colorado Springs",
+     "city": "Colorado Springs"
+    },
+    {
+     "company": "Baker Distributing",
+     "branch": "Baker Distributing \u2013 Ice Design Center (Denver)",
+     "city": "Denver"
+    },
+    {
+     "company": "Gustave A. Larson",
+     "branch": "Gustave A. Larson \u2013 Denver",
+     "city": "Denver"
+    },
+    {
+     "company": "Comfort Air Distributing",
+     "branch": "Comfort Air Distributing \u2013 Centennial",
+     "city": "Centennial"
     },
     {
      "company": "RSD",
@@ -95081,9 +95151,44 @@
      "city": "Centennial"
     },
     {
+     "company": "Comfort Air Distributing",
+     "branch": "Comfort Air Distributing \u2013 Denver",
+     "city": "Denver"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson - Denver (Plumbing/PVF & HVAC)",
+     "city": "Denver"
+    },
+    {
+     "company": "Hercules Industries",
+     "branch": "Hercules Industries (HQ) - Denver",
+     "city": "Denver"
+    },
+    {
      "company": "RSD (Refrigeration Supplies Distributor)",
      "branch": "RSD (Refrigeration Supplies Distributor) \u2013 Denver",
      "city": "Denver"
+    },
+    {
+     "company": "Trane Supply",
+     "branch": "Trane Supply \u2013 Denver (Bryant)",
+     "city": "Denver"
+    },
+    {
+     "company": "United Refrigeration",
+     "branch": "United Refrigeration \u2013 Denver",
+     "city": "Denver"
+    },
+    {
+     "company": "Baker Distributing Company",
+     "branch": "Baker Distributing Company - Denver",
+     "city": "Denver"
+    },
+    {
+     "company": "Ferguson Plumbing Supply",
+     "branch": "Ferguson Plumbing Supply - Thornton",
+     "city": "Thornton"
     },
     {
      "company": "Geary Pacific Supply",
@@ -95101,20 +95206,194 @@
      "city": "Eagle"
     },
     {
+     "company": "Hercules Industries",
+     "branch": "Hercules Industries - Denver Commercial",
+     "city": "Denver"
+    },
+    {
+     "company": "Hercules Industries",
+     "branch": "Hercules Industries - North Denver",
+     "city": "Denver"
+    },
+    {
+     "company": "Reece HVAC",
+     "branch": "Reece HVAC - Denver",
+     "city": "Denver"
+    },
+    {
+     "company": "Sid Harvey",
+     "branch": "Sid Harvey \u2013 Fort Collins",
+     "city": "Fort Collins"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing Supply \u2013 Fort Collins",
+     "city": "Fort Collins"
+    },
+    {
+     "company": "Trane Supply",
+     "branch": "Trane Supply - Fort Collins",
+     "city": "Fort Collins"
+    },
+    {
      "company": "Geary Pacific Supply",
      "branch": "Geary Pacific Supply - Loveland",
      "city": "Loveland"
+    },
+    {
+     "company": "Hercules Industries",
+     "branch": "Hercules Industries - Fort Collins",
+     "city": "Fort Collins"
+    },
+    {
+     "company": "Gustave A. Larson",
+     "branch": "Gustave A. Larson \u2013 Colorado Springs",
+     "city": "Colorado Springs"
+    },
+    {
+     "company": "Trane Supply",
+     "branch": "Trane Supply - Colorado Springs",
+     "city": "Colorado Springs"
+    },
+    {
+     "company": "Gustave A. Larson",
+     "branch": "Gustave A. Larson \u2013 Denver South (Englewood)",
+     "city": "Englewood"
+    },
+    {
+     "company": "Sid Harvey",
+     "branch": "Sid Harvey - Centennial",
+     "city": "Centennial"
+    },
+    {
+     "company": "Sid Harvey",
+     "branch": "Sid Harvey - Denver",
+     "city": "Denver"
+    },
+    {
+     "company": "Trane Supply",
+     "branch": "Trane Supply - Englewood",
+     "city": "Englewood"
+    },
+    {
+     "company": "Gustave A. Larson",
+     "branch": "Gustave A. Larson \u2013 Fort Collins",
+     "city": "Fort Collins"
+    },
+    {
+     "company": "Gustave A. Larson",
+     "branch": "Gustave A. Larson \u2013 Pueblo",
+     "city": "Pueblo"
+    },
+    {
+     "company": "Gustave A. Larson",
+     "branch": "Gustave A. Larson \u2013 Grand Junction",
+     "city": "Grand Junction"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing Supply (Colorado Springs)",
+     "city": "Colorado Springs"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing & HVAC Supply - Arvada",
+     "city": "Arvada"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing Supply - Littleton",
+     "city": "Littleton"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing Supply - Sheridan",
+     "city": "Sheridan"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Waterworks - Aurora",
+     "city": "Aurora"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing Supply (Pueblo)",
+     "city": "Pueblo"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing Supply - Glenwood Springs",
+     "city": "Glenwood Springs"
+    },
+    {
+     "company": "Hercules Industries",
+     "branch": "Hercules Industries - Pueblo",
+     "city": "Pueblo"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing Supply (Plumbing/PVF)",
+     "city": "Montrose"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing Supply",
+     "city": "Granby"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing Supply \u2013 Durango",
+     "city": "Durango"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing Supply (Plumbing/PVF)",
+     "city": "Grand Junction"
+    },
+    {
+     "company": "Ferguson",
+     "branch": "Ferguson Plumbing Supply (Plumbing/PVF)",
+     "city": "Silverthorne"
+    },
+    {
+     "company": "Hercules Industries",
+     "branch": "Hercules Industries - Grand Junction",
+     "city": "Grand Junction"
+    },
+    {
+     "company": "Trane Supply",
+     "branch": "Trane Supply - Grand Junction",
+     "city": "Grand Junction"
     }
    ],
    "cities": [
+    "Arvada",
+    "Aurora",
+    "Avon",
+    "Broomfield",
     "Centennial",
     "Colorado Springs",
     "Denver",
+    "Durango",
     "Eagle",
-    "Loveland"
+    "Englewood",
+    "Fort Collins",
+    "Glenwood Springs",
+    "Granby",
+    "Grand Junction",
+    "Littleton",
+    "Longmont",
+    "Louisville",
+    "Loveland",
+    "Montrose",
+    "Pueblo",
+    "Sheridan",
+    "Silverthorne",
+    "Steamboat Springs",
+    "Thornton"
    ],
    "source": "https://www.refcoswiss.com",
-   "notes": "HVAC/R service-tool maker (manifolds, vacuum pumps, recovery, gauges, hoses, leak detection, charging scales) and mini-split condensate pumps (Gobi II, Combi, VAMP-F). Verified Dec 4, 2026: RSD Denver + Centennial by live per-branch stock on rsd.net (Gobi II REFC 3004145, 1 and 2 in stock, same-day pickup); Geary Pacific 5 CO branches by Geary's own line card (May 20, 2021, still hosted) listing REFCO in the Tools column in the same document that lists all five branches, corroborated by a live Refco product page and brand facet. Range actually observed at verified branches is condensate pumps. Refco publishes no US distributor list or dealer locator; US site is refcoswiss.com, refco.com now serves the Swiss parent site."
+   "notes": "HVAC/R service-tool maker (manifolds, vacuum pumps, recovery, gauges, hoses, leak detection, charging scales) and mini-split condensate pumps (Gobi II, Combi, VAMP-F). Verified Dec 4, 2026: RSD Denver + Centennial by live per-branch stock on rsd.net (Gobi II REFC 3004145, 1 and 2 in stock, same-day pickup); Geary Pacific 5 CO branches by Geary's own line card (May 20, 2021, still hosted) listing REFCO in the Tools column in the same document that lists all five branches, corroborated by a live Refco product page and brand facet. Range actually observed at verified branches is condensate pumps. Refco publishes no US distributor list or dealer locator; US site is refcoswiss.com, refco.com now serves the Swiss parent site. Chain-level carriage (distributor's own brand list / catalog, no per-branch stock evidence) also verified Dec 4, 2026 for Sid Harvey, Comfort Air Distributing, Trane Supply, United Refrigeration, Baker Distributing, Ferguson, Gustave A. Larson (GoHVACR brands page), Hercules Industries, and Reece HVAC \u2014 52 further Colorado branches."
   },
   {
    "brand": "Reflectix, Inc",

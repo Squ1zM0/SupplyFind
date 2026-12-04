@@ -143,6 +143,7 @@
         "KOHLER",
         "Moen",
         "PROFLO",
+        "Refco",
         "Rinnai",
         "Signature Hardware",
         "State",
@@ -167,7 +168,8 @@
       ],
       "sources": [
         "https://www.ferguson.com/store/co/pueblo",
-        "https://www.google.com/maps/place/Ferguson+Plumbing+Pueblo"
+        "https://www.google.com/maps/place/Ferguson+Plumbing+Pueblo",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "trades": [
         "Plumbing"

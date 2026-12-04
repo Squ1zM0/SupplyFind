@@ -376,6 +376,7 @@
         "KOHLER",
         "Moen",
         "PROFLO",
+        "Refco",
         "Rinnai",
         "Signature Hardware",
         "State",
@@ -400,7 +401,8 @@
       ],
       "sources": [
         "https://www.ferguson.com/store/co/arvada/hvac-1805",
-        "https://www.mapquest.com/us/colorado/ferguson-plumbing-supply-275275649"
+        "https://www.mapquest.com/us/colorado/ferguson-plumbing-supply-275275649",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "trades": [
         "HVAC",
@@ -447,6 +449,7 @@
         "KOHLER",
         "Moen",
         "PROFLO",
+        "Refco",
         "Rinnai",
         "Signature Hardware",
         "State",
@@ -467,7 +470,8 @@
       ],
       "sources": [
         "https://www.fergusonhvac.com/wp-content/uploads/2023/01/1866470_HVAC_Line-Cards_NATL_American-Standard-Line-Card-1.pdf",
-        "https://www.fergusonhome.com/brands/c109293"
+        "https://www.fergusonhome.com/brands/c109293",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "trades": [
         "Plumbing"
@@ -512,6 +516,7 @@
         "KOHLER",
         "Moen",
         "PROFLO",
+        "Refco",
         "Rinnai",
         "Signature Hardware",
         "State",
@@ -532,7 +537,8 @@
       ],
       "sources": [
         "https://www.fergusonhvac.com/wp-content/uploads/2023/01/1866470_HVAC_Line-Cards_NATL_American-Standard-Line-Card-1.pdf",
-        "https://www.fergusonhome.com/brands/c109293"
+        "https://www.fergusonhome.com/brands/c109293",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "trades": [
         "Plumbing"
@@ -578,6 +584,7 @@
         "Mueller Company",
         "NIBCO",
         "Powell Valves",
+        "Refco",
         "XOMOX"
       ],
       "manufacturersPartsFor": [],
@@ -597,7 +604,8 @@
         "Plumbing"
       ],
       "sources": [
-        "https://www.manta.com/c/mmst70t/ferguson-aurora-showroom"
+        "https://www.manta.com/c/mmst70t/ferguson-aurora-showroom",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "trades": [
         "Waterworks"

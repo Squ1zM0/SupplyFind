@@ -230,6 +230,7 @@
         "KOHLER",
         "Moen",
         "PROFLO",
+        "Refco",
         "Rinnai",
         "Signature Hardware",
         "State",
@@ -260,7 +261,8 @@
       "geoSource": "Map geocoder, full-address match, verified against branch street/city/zip",
       "notes": "Ferguson Plumbing Supply, Steamboat Springs. Added 2026-10-24 in non-Winsupply chain sweep; branch was in neither dataset. Ferguson Selection Center shares the same address (counted as one physical location).",
       "sources": [
-        "https://www.ferguson.com/store/co/steamboat+springs/plumbingpvf-1182"
+        "https://www.ferguson.com/store/co/steamboat+springs/plumbingpvf-1182",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "lat": 40.51022,
       "lon": -106.85841,
@@ -288,6 +290,7 @@
         "KOHLER",
         "Moen",
         "PROFLO",
+        "Refco",
         "Rinnai",
         "Signature Hardware",
         "State",
@@ -318,7 +321,8 @@
       "geoSource": "Map geocoder, full-address match, verified against branch street/city/zip",
       "notes": "Ferguson Plumbing Supply, Avon (Vail valley). Added 2026-10-24 in non-Winsupply chain sweep; branch was in neither dataset. XPRESSNET desk at the same address (counted as one physical location).",
       "sources": [
-        "https://www.ferguson.com/store/co/avon/plumbingpvf-2779"
+        "https://www.ferguson.com/store/co/avon/plumbingpvf-2779",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "lat": 39.6219,
       "lon": -106.47908,

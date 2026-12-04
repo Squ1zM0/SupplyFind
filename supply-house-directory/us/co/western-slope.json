@@ -97,7 +97,8 @@
         "Amana",
         "Kohler",
         "Moen",
-        "Delta"
+        "Delta",
+        "Refco"
       ],
       "partsFor": [
         "Plumbing"
@@ -110,7 +111,8 @@
       "website": "https://www.ferguson.com/",
       "sources": [
         "https://www.ferguson.com/store/co/montrose/plumbingpvf-1805",
-        "https://www.google.com/maps/place/Ferguson+Montrose"
+        "https://www.google.com/maps/place/Ferguson+Montrose",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "notes": "Multi-trade distributor carrying HVAC (American Standard, Fujitsu, Mitsubishi, Honeywell), plumbing (Kohler, Moen, Delta), and waterworks products. Source: Ferguson official line cards, verified 2025-12-26",
       "trades": [
@@ -163,7 +165,8 @@
         "Amana",
         "Kohler",
         "Moen",
-        "Delta"
+        "Delta",
+        "Refco"
       ],
       "partsFor": [
         "Plumbing"
@@ -175,7 +178,8 @@
       "website": "https://www.ferguson.com/",
       "sources": [
         "https://www.ferguson.com/store/co/granby/plumbingpvf-1568",
-        "https://www.google.com/maps/place/Ferguson+Granby"
+        "https://www.google.com/maps/place/Ferguson+Granby",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "notes": "Multi-trade distributor carrying HVAC (American Standard, Fujitsu, Mitsubishi, Honeywell), plumbing (Kohler, Moen, Delta), and waterworks products. Source: Ferguson official line cards, verified 2025-12-26",
       "trades": [
@@ -400,6 +404,7 @@
         "KOHLER",
         "Moen",
         "PROFLO",
+        "Refco",
         "Rinnai",
         "Signature Hardware",
         "State",
@@ -413,7 +418,8 @@
       ],
       "website": "https://www.ferguson.com/store/co/durango/plumbingpvf-0421",
       "sources": [
-        "https://www.ferguson.com/store/co/durango/plumbingpvf-0421"
+        "https://www.ferguson.com/store/co/durango/plumbingpvf-0421",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "notes": "Multi-trade distributor carrying HVAC (American Standard, Fujitsu, Mitsubishi, Honeywell), plumbing (Kohler, Moen, Delta), and waterworks products. Source: Ferguson official line cards, verified 2025-12-26 [2026-10-24: spreadsheet holds Ferguson Plumbing Supply at this same address with phone 970-317-6062 (official store page) \u2014 possible counter + showroom pair at one address; NOT merged without confirmation.] [Oct 26, 2026: CONVERTED from Ferguson Home showroom record to the plumbing counter per Fred's call \u2014 trades Plumbing-only per Ferguson's official designation; phone/website now the counter's (970-317-6062, Ferguson store page plumbingpvf-0421). Id kept for stability (was the showroom record). The pre-conversion multi-trade note is superseded for trade scope. The showroom is not separately represented in the repo. Brand list carried over (13 Ferguson plumbing brands, matching the workbook counter row); a counter-verified brand list is still pending.]",
       "trades": [
@@ -469,6 +475,7 @@
         "KOHLER",
         "Moen",
         "PROFLO",
+        "Refco",
         "Rinnai",
         "Signature Hardware",
         "State",
@@ -485,7 +492,8 @@
       "website": "https://www.ferguson.com/",
       "sources": [
         "https://www.ferguson.com/store/co/grand-junction/plumbingpvf-1021",
-        "https://www.google.com/maps/place/Ferguson+Plumbing+Supply+Grand+Junction"
+        "https://www.google.com/maps/place/Ferguson+Plumbing+Supply+Grand+Junction",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "notes": "Multi-trade distributor carrying HVAC (American Standard, Fujitsu, Mitsubishi, Honeywell), plumbing (Kohler, Moen, Delta), and waterworks products. Source: Ferguson official line cards, verified 2025-12-26 [Oct 26, 2026: Trade corrected to Plumbing-only \u2014 Ferguson's official branch designation for this address is Plumbing/PVF only; no Ferguson HVAC designation found here. (Trade-scope research.)]",
       "trades": [
@@ -543,6 +551,7 @@
         "KOHLER",
         "Moen",
         "PROFLO",
+        "Refco",
         "Rinnai",
         "Signature Hardware",
         "State",
@@ -559,7 +568,8 @@
       "website": "https://www.ferguson.com/",
       "sources": [
         "https://www.ferguson.com/store/co/silverthorne/plumbingpvf-0431",
-        "https://www.google.com/maps/place/Ferguson+Silverthorne"
+        "https://www.google.com/maps/place/Ferguson+Silverthorne",
+        "https://www.ferguson.com/category/refco-manufacturing/"
       ],
       "notes": "Multi-trade distributor carrying HVAC (American Standard, Fujitsu, Mitsubishi, Honeywell), plumbing (Kohler, Moen, Delta), and waterworks products. Source: Ferguson official line cards, verified 2025-12-26 [Oct 26, 2026: Trade corrected to Plumbing-only \u2014 Ferguson's official branch designation for this address is Plumbing/PVF only; no Ferguson HVAC designation found here. (Trade-scope research.)]",
       "trades": [
@@ -2426,7 +2436,8 @@
       "branchLocatorUrl": "https://www.herculesindustries.com",
       "brandsRep": [
         "Hercules",
-        "Hercules MightyTough"
+        "Hercules MightyTough",
+        "Refco"
       ],
       "brandListType": "published line card (spreadsheet v4)",
       "brandsNote": "",
@@ -2454,7 +2465,8 @@
       "notes": "ZIP not shown - left blank | V2 2026-10-24: No published third-party brand line card found. Hercules is primarily a manufacturer/distributor of its own HVAC sheet metal/duct and its own Hercules MightyTough sealants and adhesives (per official About page); distributed equipment brands are not published as a line card. Call branch to confirm equipment lines. [Added to SupplyFind 2026-10-24 from Colorado spreadsheet v4; coordinates pending verification.]",
       "sources": [
         "https://www.herculesindustries.com",
-        "https://www.herculesindustries.com/"
+        "https://www.herculesindustries.com/",
+        "https://www.herculesindustries.com/brands"
       ],
       "lat": 39.05974,
       "lon": -108.54825,
@@ -2856,6 +2868,7 @@
       "branchLocatorUrl": "https://www.tranesupply.com/store-locator/",
       "brandsRep": [
         "Ameristar",
+        "Refco",
         "ServiceFirst",
         "Trane"
       ],
@@ -2885,7 +2898,8 @@
       "notes": "Single-brand OEM; email as published in certified listing | V2 2026-10-24: Single-brand OEM distributor, company-wide. No additional parts/accessory brands officially published on tranesupply.com; RunTru/American Standard NOT added because Trane Supply itself does not publish them as carried lines. Do not pad. [Added to SupplyFind 2026-10-24 from Colorado spreadsheet v4; coordinates pending verification.]",
       "sources": [
         "https://www.tranesupply.com/store-locator/",
-        "https://location.com/categories/contractors/co/grand-junction/en/trane-supply-2668215930"
+        "https://location.com/categories/contractors/co/grand-junction/en/trane-supply-2668215930",
+        "https://www.tranesupply.com/product/combi/01t4w00000P2CNOAA3"
       ],
       "lat": 39.092,
       "lon": -108.61225,

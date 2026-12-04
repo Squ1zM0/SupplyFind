@@ -465,7 +465,8 @@
       "branchLocatorUrl": "https://www.herculesindustries.com",
       "brandsRep": [
         "Hercules",
-        "Hercules MightyTough"
+        "Hercules MightyTough",
+        "Refco"
       ],
       "brandListType": "published line card (spreadsheet v4)",
       "brandsNote": "",
@@ -493,7 +494,8 @@
       "notes": "Phone/address from FirstCo locator | V2 2026-10-24: No published third-party brand line card found. Hercules is primarily a manufacturer/distributor of its own HVAC sheet metal/duct and its own Hercules MightyTough sealants and adhesives (per official About page); distributed equipment brands are not published as a line card. Call branch to confirm equipment lines. [Added to SupplyFind 2026-10-24 from Colorado spreadsheet v4; coordinates pending verification.]",
       "sources": [
         "https://www.herculesindustries.com",
-        "http://firstco.com/locate/"
+        "http://firstco.com/locate/",
+        "https://www.herculesindustries.com/brands"
       ],
       "lat": 38.27195,
       "lon": -104.61738,

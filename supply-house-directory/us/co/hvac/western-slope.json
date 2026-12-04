@@ -37,6 +37,7 @@
         "Mitsubishi",
         "Bard",
         "Drake",
+        "Refco",
         "Sporlan",
         "Sanuvox",
         "Emerson"
@@ -44,7 +45,8 @@
       "services": [],
       "sources": [
         "https://www.galarson.com/locations",
-        "https://www.google.com/maps/place/Gustave+A+Larson+Grand+Junction"
+        "https://www.google.com/maps/place/Gustave+A+Larson+Grand+Junction",
+        "https://www.gohvacr.com/brands"
       ],
       "trades": [
         "HVAC"
