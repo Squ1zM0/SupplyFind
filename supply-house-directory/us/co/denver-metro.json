@@ -351,6 +351,7 @@
         "LG",
         "Mitsubishi",
         "Honeywell",
+        "Refco",
         "Trane",
         "York",
         "Rheem",
@@ -363,7 +364,8 @@
       "notes": "RSD Store #74. HVAC/R wholesaler representing Carrier, Copeland, Emerson, Fujitsu, LG, Mitsubishi, Honeywell, and other major brands. Relocated from 6825 S Galena St. Address verified via Google Business Profile and official RSD store locator (Store #74), 2025-12-27.",
       "sources": [
         "https://www.rsd.net/store/0074-centennial-co",
-        "https://www.google.com/maps/place/RSD+Centennial"
+        "https://www.google.com/maps/place/RSD+Centennial",
+        "https://www.rsd.net/item?item_no=REFC+3004145"
       ],
       "trades": [
         "HVAC"
@@ -2710,7 +2712,8 @@
       "lat": 39.7821,
       "lon": -105.0112,
       "brandsRep": [
-        "Mars"
+        "Mars",
+        "Refco"
       ],
       "partsFor": [
         "HVAC"
@@ -2721,7 +2724,8 @@
       ],
       "sources": [
         "https://www.rsd.net/locations/?storenumber=72",
-        "https://www.google.com/maps/place/RSD+Denver"
+        "https://www.google.com/maps/place/RSD+Denver",
+        "https://www.rsd.net/item?item_no=REFC+3004145"
       ],
       "notes": "Independent HVAC/R wholesaler representing Carrier, Copeland, Emerson, Fujitsu, LG, Mitsubishi, Honeywell, and other major brands. Source: RSD manufacturer line card, verified 2025-12-26 [Arrival coordinates refined 2025-12-27: Multi-tenant complex] 2026-10-24: brandsRep replaced with Mars only, branch-stock-verified subset, NOT saturated; prior 53-brand list was a Lohmiller copy.",
       "trades": [
@@ -5044,6 +5048,7 @@
         "NTI Boilers",
         "Nu-Calgon",
         "Packard",
+        "Refco",
         "Rehau",
         "Resideo",
         "Robertshaw",
@@ -5096,7 +5101,9 @@
       "notes": "ZIP not shown - left blank; company-wide line card | V2 2026-10-24: Company-wide, verified against v1: 2025 Geary Pacific Partner Program line card. No newer card found; this remains the latest published card found. [Added to SupplyFind 2026-10-24 from Colorado spreadsheet v4; coordinates pending verification.]",
       "sources": [
         "http://www.gearypacific.com",
-        "http://www.gearypacific.com/"
+        "http://www.gearypacific.com/",
+        "https://www.gearypacific.com/ASSETS/WAREHOUSE_DOCUMENTS_PATH/LineCard_5-20-2021.pdf",
+        "https://www.gearypacific.com/2605397/Product/Refco-3004145"
       ],
       "lat": 39.59282,
       "lon": -104.84526,
@@ -5138,6 +5145,7 @@
         "NTI Boilers",
         "Nu-Calgon",
         "Packard",
+        "Refco",
         "Rehau",
         "Resideo",
         "Robertshaw",
@@ -5190,7 +5198,9 @@
       "notes": "Fax from official 2025 Partner Program line card; company-wide line card | V2 2026-10-24: Company-wide, verified against v1: 2025 Geary Pacific Partner Program line card. No newer card found; this remains the latest published card found. [Added to SupplyFind 2026-10-24 from Colorado spreadsheet v4; coordinates pending verification.]",
       "sources": [
         "http://www.gearypacific.com",
-        "http://www.gearypacific.com/"
+        "http://www.gearypacific.com/",
+        "https://www.gearypacific.com/ASSETS/WAREHOUSE_DOCUMENTS_PATH/LineCard_5-20-2021.pdf",
+        "https://www.gearypacific.com/2605397/Product/Refco-3004145"
       ],
       "fax": "303-292-7357",
       "lat": 39.80384,
@@ -5233,6 +5243,7 @@
         "NTI Boilers",
         "Nu-Calgon",
         "Packard",
+        "Refco",
         "Rehau",
         "Resideo",
         "Robertshaw",
@@ -5285,7 +5296,9 @@
       "notes": "ZIP not verified - left blank; company-wide line card | V2 2026-10-24: Company-wide, verified against v1: 2025 Geary Pacific Partner Program line card. No newer card found; this remains the latest published card found. [Added to SupplyFind 2026-10-24 from Colorado spreadsheet v4; coordinates pending verification.]",
       "sources": [
         "http://www.gearypacific.com",
-        "http://www.gearypacific.com/"
+        "http://www.gearypacific.com/",
+        "https://www.gearypacific.com/ASSETS/WAREHOUSE_DOCUMENTS_PATH/LineCard_5-20-2021.pdf",
+        "https://www.gearypacific.com/2605397/Product/Refco-3004145"
       ],
       "fax": "970-328-0728",
       "lat": 39.66331,

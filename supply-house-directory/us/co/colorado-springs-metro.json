@@ -2275,6 +2275,7 @@
         "NTI Boilers",
         "Nu-Calgon",
         "Packard",
+        "Refco",
         "Rehau",
         "Resideo",
         "Robertshaw",
@@ -2327,7 +2328,9 @@
       "notes": "Address/phone/fax from official 2025 Partner Program line card | V2 2026-10-24: Company-wide, verified against v1: 2025 Geary Pacific Partner Program line card. No newer card found; this remains the latest published card found. [Added to SupplyFind 2026-10-24 from Colorado spreadsheet v4; coordinates pending verification.]",
       "sources": [
         "http://www.gearypacific.com",
-        "https://47151432.fs1.hubspotusercontent-na1.net/hubfs/47151432/2025%20Geary%20Pacific%20Supply%20Partner%20Program-1.pdf"
+        "https://47151432.fs1.hubspotusercontent-na1.net/hubfs/47151432/2025%20Geary%20Pacific%20Supply%20Partner%20Program-1.pdf",
+        "https://www.gearypacific.com/ASSETS/WAREHOUSE_DOCUMENTS_PATH/LineCard_5-20-2021.pdf",
+        "https://www.gearypacific.com/2605397/Product/Refco-3004145"
       ],
       "fax": "719-591-2536",
       "lat": 38.79186,

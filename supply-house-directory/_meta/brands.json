@@ -1,7 +1,7 @@
 {
  "version": "2.1",
- "updated": "2026-10-26",
- "count": 3006,
+ "updated": "2026-12-04",
+ "count": 3007,
  "source": "Rebuilt 2026-10-26 by inverting live branch brandsRep across both file sets (584 records) after the v2 port; cross-ref metadata attached where the brand is in the workbook cross-reference (3,926 rows); orphaned and non-brand entries retained flagged, not deleted.",
  "brands": [
   "3G LIGHTING",
@@ -2237,6 +2237,7 @@
   "Reed Mfg.",
   "Reel-O-Matic (Un-Reeling Equipment)",
   "Reelcraft Industries",
+  "Refco",
   "Reflectix, Inc",
   "Refrigeration Research, Inc",
   "Refrigeration Technologies",
@@ -95060,6 +95061,60 @@
    ],
    "source": "https://www.rexelusa.com/brands",
    "notes": "Crum company-wide list (crum.com); per-branch stocking not individually confirmed"
+  },
+  {
+   "brand": "Refco",
+   "parent": "REFCO Manufacturing (US) Inc.",
+   "categories": [
+    "HVAC and refrigeration",
+    "service tools and condensate pumps"
+   ],
+   "supplyHouses": [
+    {
+     "company": "Geary Pacific Supply",
+     "branch": "Geary Pacific Supply - Colorado Springs",
+     "city": "Colorado Springs"
+    },
+    {
+     "company": "RSD",
+     "branch": "RSD \u2013 Centennial",
+     "city": "Centennial"
+    },
+    {
+     "company": "RSD (Refrigeration Supplies Distributor)",
+     "branch": "RSD (Refrigeration Supplies Distributor) \u2013 Denver",
+     "city": "Denver"
+    },
+    {
+     "company": "Geary Pacific Supply",
+     "branch": "Geary Pacific Supply - Centennial",
+     "city": "Centennial"
+    },
+    {
+     "company": "Geary Pacific Supply",
+     "branch": "Geary Pacific Supply - Denver",
+     "city": "Denver"
+    },
+    {
+     "company": "Geary Pacific Supply",
+     "branch": "Geary Pacific Supply - Eagle",
+     "city": "Eagle"
+    },
+    {
+     "company": "Geary Pacific Supply",
+     "branch": "Geary Pacific Supply - Loveland",
+     "city": "Loveland"
+    }
+   ],
+   "cities": [
+    "Centennial",
+    "Colorado Springs",
+    "Denver",
+    "Eagle",
+    "Loveland"
+   ],
+   "source": "https://www.refcoswiss.com",
+   "notes": "HVAC/R service-tool maker (manifolds, vacuum pumps, recovery, gauges, hoses, leak detection, charging scales) and mini-split condensate pumps (Gobi II, Combi, VAMP-F). Verified Dec 4, 2026: RSD Denver + Centennial by live per-branch stock on rsd.net (Gobi II REFC 3004145, 1 and 2 in stock, same-day pickup); Geary Pacific 5 CO branches by Geary's own line card (May 20, 2021, still hosted) listing REFCO in the Tools column in the same document that lists all five branches, corroborated by a live Refco product page and brand facet. Range actually observed at verified branches is condensate pumps. Refco publishes no US distributor list or dealer locator; US site is refcoswiss.com, refco.com now serves the Swiss parent site."
   },
   {
    "brand": "Reflectix, Inc",
